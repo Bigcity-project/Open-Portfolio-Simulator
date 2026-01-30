@@ -1,0 +1,6 @@
+@Open_Portfolio_Simulator_HostAddress = http://localhost:5063
+
+GET {{Open_Portfolio_Simulator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
